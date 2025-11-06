@@ -1,0 +1,23 @@
+extends layout
+
+block content
+  section.report-container
+    h2 Reports
+    p Select report type:
+    form(action='/report' method='POST')
+      select(name='type')
+        option(value='stock') Stock Report
+        option(value='sales') Sales Report
+      button(type='submit') Generate Report
+
+    if reportData
+      table
+        thead
+          tr
+            each header in reportHeaders
+              th= header
+        tbody
+          each row in reportData
+            tr
+              each value in row
+                td= value

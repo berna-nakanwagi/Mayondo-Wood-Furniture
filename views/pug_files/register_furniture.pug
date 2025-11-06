@@ -1,0 +1,24 @@
+extends layout
+block content
+  section.form-container
+    h2 Register Furniture Product
+    form(action='/registerFurniture' method='POST')
+      label(for='productName') Furniture Name:
+      input(type='text' name='productName' required)
+
+      label(for='type') Type (e.g. sofa, bed, table):
+      input(type='text' name='type')
+
+      label(for='costPrice') Cost Price:
+      input(type='number' name='costPrice' step='0.01')
+
+      label(for='productPrice') Selling Price:
+      input(type='number' name='productPrice' step='0.01')
+
+      label(for='supplierName') Supplier:
+      input(type='text' name='supplierName')
+
+      label(for='quantity') Quantity:
+      input(type='number' name='quantity' min='1')
+
+      button(type='submit') Save Furniture

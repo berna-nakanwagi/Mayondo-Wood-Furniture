@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1.0')
+    title MWF | #{title}
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    header
+      h1 Mayondo Wood and Furniture (MWF) Ltd
+      nav
+        ul
+          li: a(href='/') Home
+          li: a(href='/registerWood') Register Wood
+          li: a(href='/registerFurniture') Register Furniture
+          li: a(href='/sales') Record Sale
+          li: a(href='/report') Reports
+          li: a(href='/logout') Logout
+    main
+      block content
+    footer
+      p © 2025 Mayondo Wood & Furniture Ltd. All Rights Reserved.

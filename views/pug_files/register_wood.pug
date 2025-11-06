@@ -1,0 +1,33 @@
+extends layout
+block content
+  section.form-container
+    h2 Register Wood Product
+    form(action='/registerWood' method='POST')
+      label(for='productName') Product Name:
+      input(type='text' name='productName' required)
+
+      label(for='productType') Type:
+      input(type='text' name='productType' required)
+
+      label(for='supplierName') Supplier Name:
+      input(type='text' name='supplierName')
+
+      label(for='quantity') Quantity:
+      input(type='number' name='quantity' min='1')
+
+      label(for='costPrice') Cost Price:
+      input(type='number' name='costPrice' step='0.01')
+
+      label(for='productPrice') Selling Price:
+      input(type='number' name='productPrice' step='0.01')
+
+      label(for='quality') Quality:
+      input(type='text' name='quality')
+
+      label(for='color') Color (optional):
+      input(type='text' name='color')
+
+      label(for='measurements') Measurements (optional):
+      input(type='text' name='measurements')
+
+      button(type='submit') Save Wood

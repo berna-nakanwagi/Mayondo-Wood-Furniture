@@ -1,0 +1,31 @@
+extends layout
+block content
+  section.form-container
+    h2 Record Sale
+    form(action='/sales' method='POST')
+      label(for='customerName') Customer Name:
+      input(type='text' name='customerName' required)
+
+      label(for='productType') Product Type:
+      select(name='productType')
+        option(value='wood') Wood
+        option(value='furniture') Furniture
+
+      label(for='productName') Product Name:
+      input(type='text' name='productName' required)
+
+      label(for='quantity') Quantity:
+      input(type='number' name='quantity' required)
+
+      label(for='paymentType') Payment Type:
+      select(name='paymentType')
+        option(value='cash') Cash
+        option(value='cheque') Cheque
+        option(value='overdraft') Bank Overdraft
+
+      label(for='transport') Transport Provided? (5% added)
+      select(name='transport')
+        option(value='no') No
+        option(value='yes') Yes
+
+      button(type='submit') Record Sale
